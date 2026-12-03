@@ -138,6 +138,36 @@ command = 'python3 "$HOME/.config/herdr/focus-space.py" last'
 description = "切换到最后一个 Space"
 
 [[keys.command]]
+key = "prefix+y"
+type = "plugin_action"
+command = "yatd.panel-project"
+description = "Open YATD Project Panel"
+
+[[keys.command]]
+key = "prefix+shift+y"
+type = "plugin_action"
+command = "yatd.panel-daily-longterm"
+description = "Open YATD Daily + Long-term Panels"
+
+[[keys.command]]
+key = "prefix+m"
+type = "plugin_action"
+command = "yatd.panel-reminders"
+description = "Open YATD Global & Personal Panel"
+
+[[keys.command]]
+key = "prefix+shift+o"
+type = "plugin_action"
+command = "yatd.open-board"
+description = "Open YATD Board Overlay"
+
+[[keys.command]]
+key = "prefix+shift+a"
+type = "plugin_action"
+command = "yatd.quick-capture"
+description = "YATD Quick Capture"
+
+[[keys.command]]
 key = "prefix+t"
 type = "plugin_action"
 command = "herdr-tsk.open-board"
