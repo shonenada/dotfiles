@@ -21,6 +21,10 @@ keybind = alt+left=text:\x1b[1;3D
 keybind = alt+up=text:\x1b[1;3A
 keybind = alt+down=text:\x1b[1;3B
 
+# Pass Cmd+Shift+Up/Down to Herdr instead of jumping between prompts.
+keybind = cmd+shift+up=csi:1;10A
+keybind = cmd+shift+down=csi:1;10B
+
 shell-integration = zsh
 shell-integration-features = true
 mouse-scroll-multiplier = 3

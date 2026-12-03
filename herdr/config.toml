@@ -69,6 +69,19 @@ toggle_sidebar = "prefix+b"
 detach = "prefix+q"
 help = "prefix+?"
 
+# 将当前 Space 上下移动一位；worktree 分组一起移动，首尾不循环。
+[[keys.command]]
+key = "cmd+shift+up"
+type = "shell"
+command = 'python3 "$HOME/.config/herdr/move-workspace.py" up'
+description = "将当前 Space 向上移动一位"
+
+[[keys.command]]
+key = "cmd+shift+down"
+type = "shell"
+command = 'python3 "$HOME/.config/herdr/move-workspace.py" down'
+description = "将当前 Space 向下移动一位"
+
 # 按列表顺序跳转 Space；9 始终跳到最后一个。
 [[keys.command]]
 key = "cmd+ctrl+1"
@@ -123,3 +136,13 @@ key = "cmd+ctrl+9"
 type = "shell"
 command = 'python3 "$HOME/.config/herdr/focus-space.py" last'
 description = "切换到最后一个 Space"
+
+[[keys.command]]
+key = "prefix+t"
+type = "plugin_action"
+command = "herdr-tsk.open-board"
+
+[[keys.command]]
+key = "prefix+a"
+type = "plugin_action"
+command = "herdr-tsk.quick-capture"
